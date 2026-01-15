@@ -1,0 +1,626 @@
+/* coffee font */
+/* អនុវត្តលើ Navbar ទាំងមូល */
+.custom-nav {
+  background-color: #432818 !important;
+  font-family: "Vollkorn", serif; /* ប្រើ Font Vollkorn */
+}
+
+/* អនុវត្តលើឈ្មោះ Logo */
+.coffee-logo {
+  font-family: "Vollkorn", serif;
+  font-weight: 700; /* ធ្វើឱ្យអក្សរដិត */
+  color: #bb9457 !important;
+  /* color: #bb9457; */
+}
+
+/* អនុវត្តលើ Menu Links */
+.custom-nav .nav-custom-link {
+  font-family: "Vollkorn", serif;
+  color: #ffffff !important;
+  font-size: 1.1rem; /* ដំឡើងទំហំអក្សរបន្តិចដើម្បីឱ្យមើលទៅស្អាត */
+}
+/*  font end*/
+/* ប្តូរពណ៌ Background ទៅជាត្នោតចាស់ (Espresso) */
+.custom-nav {
+  background-color: #432818 !important;
+  border-bottom: 1px solid #bb9457; /* បន្ថែមខ្សែបន្ទាត់ខាងក្រោមស្តើងៗដើម្បីឱ្យមើលឃើញរាង Navbar */
+}
+
+/* ប្តូរពណ៌អក្សរ Menu ឱ្យទៅជាពណ៌គ្រីម (Cream) ដើម្បីឱ្យធ្លោខ្លាំង */
+.custom-nav .nav-custom-link {
+  color: #ede0d4 !important;
+}
+
+/* ពណ៌នៅពេល Hover (ដាក់ Mouse ពីលើ) */
+.custom-nav .nav-custom-link:hover {
+  color: #ffffff !important;
+  text-shadow: 0 0 5px rgba(241, 195, 195, 0.3);
+}
+
+/* ប្តូរពណ៌ Logo និង Icon កាហ្វេ */
+.custom-nav .coffee-logo,
+.custom-nav .fa-mug-hot {
+  color: #ffffff !important;
+}
+/* ប្តូរពណ៌ប៊ូតុង Search ឱ្យស៊ីគ្នា */
+.btn-search {
+  background-color: #99582a; /* ប្រើពណ៌ចាស់របស់អ្នកសម្រាប់ប៊ូតុង */
+  color: white;
+  border: none;
+}
+
+.btn-search:hover {
+  background-color: #6f4e37;
+}
+/* ============banner */
+:root {
+  --bg-cream: #eae3d9;
+  --dark-forest: #073322;
+  --accent-gold: #c08240;
+  --coffee-brown: #5c3d2e;
+}
+
+.coffee-hero {
+  background-color: var(--bg-cream);
+  padding-top: 60px;
+  position: relative;
+  font-family: "Inter", sans-serif;
+  overflow: hidden;
+}
+
+/* Typography */
+.hero-title {
+  font-family: "Playfair Display", serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: var(--dark-forest);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.sub-badge {
+  color: var(--accent-gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.hero-desc {
+  color: #555;
+  font-size: 1.1rem;
+  max-width: 400px;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn-coffee {
+  background-color: var(--coffee-brown);
+  color: #fff;
+  border-radius: 50px;
+  padding: 15px 40px;
+  font-weight: 600;
+  border: none;
+  transition: transform 0.2s;
+}
+
+.btn-coffee:hover {
+  background-color: #4a3125;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* The Overlap Effect */
+.barista-overlap {
+  position: relative;
+  z-index: 10; /* Keeps her on top of everything */
+  margin-bottom: -40px; /* Pulls her down into the dark bar */
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
+}
+
+/* Right Side Stats */
+.stat-number {
+  font-size: 5rem;
+  font-weight: 800;
+  color: var(--dark-forest);
+  display: flex;
+  align-items: center;
+}
+
+.stat-number span {
+  color: var(--accent-gold);
+  font-size: 3rem;
+}
+
+.stat-label {
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #777;
+  letter-spacing: 1px;
+}
+
+/* Dark Bottom Bar */
+.footer-accent-bar {
+  background-color: var(--dark-forest);
+  border-radius: 40px 40px 0 0;
+  position: relative;
+  z-index: 5;
+  color: white;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.feature-item .icon {
+  font-size: 2rem;
+}
+
+.feature-item h6 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.feature-item p {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+  .barista-overlap {
+    margin-bottom: 0;
+    margin-top: 20px;
+  }
+  .footer-accent-bar {
+    border-radius: 0;
+  }
+}
+.btn11 > .fw-bold {
+  font-size: 3rem;
+
+  color: #bb9457;
+}
+/* menu  */
+/* កំណត់ Font និង Background ទូទៅ */
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #eae3d9; /* ពណ៌ខ្មៅដិតបំផុត */
+}
+
+.product-grid-section {
+  padding: 100px 0;
+  background-color: #eae3d9; /* ពណ៌ប្រផេះងងឹត */
+}
+
+.section-title {
+  color: #073322;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.title-underline {
+  width: 60px;
+  height: 3px;
+  background-color: #d98324;
+  margin: 15px auto;
+}
+
+/* ស្ទីល Card ផលិតផល */
+.product-item {
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  padding: 15px;
+}
+
+.product-item:hover {
+  transform: translateY(-12px);
+}
+
+.img-wrapper {
+  background-color: #ffffff; /* រក្សាផ្ទៃក្រោយរូបភាពឱ្យសដើម្បីលេចធ្លោ */
+  border-radius: 25px;
+  padding: 40px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.img-wrapper img {
+  transition: transform 0.5s ease;
+}
+
+.product-item:hover .img-wrapper img {
+  transform: scale(1.1);
+}
+
+/* ស្លាកសញ្ញា (Badges) */
+.product-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 8px 15px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  color: #fff;
+  border-bottom-left-radius: 15px;
+  text-transform: uppercase;
+}
+
+.badge-new {
+  background-color: #d98324;
+}
+.badge-sale {
+  background-color: #bc6e1d;
+}
+.badge-sold {
+  background-color: #333;
+}
+
+.sold-out img {
+  filter: grayscale(100%);
+  opacity: 0.6;
+}
+
+/* ឈ្មោះ និង តម្លៃ */
+.product-name {
+  color: #073322;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.product-price {
+  color: #d98324;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.price-old {
+  text-decoration: line-through;
+  color: #666;
+  font-size: 0.9rem;
+  margin-right: 8px;
+}
+/* ============================center  */
+
+:root {
+  --dark-green: #4a3125; /* ពណ៌បៃតងចាស់ងងឹត */
+  --accent-orange: #d98324;
+  --card-bg: #777;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.premium-coffee-section {
+  background-color: var(--dark-green);
+  padding: 100px 0;
+  color: white;
+}
+
+/* រចនារូបភាពឱ្យមានរាងមូលស្អាត */
+.custom-img {
+  border-radius: 30px;
+  object-fit: cover;
+  width: 100%;
+  transition: transform 0.4s ease;
+}
+
+.main-img {
+  height: 400px;
+}
+.small-img {
+  height: 200px;
+}
+
+.custom-img:hover {
+  transform: scale(1.03);
+}
+
+/* ស្ទីលអត្ថបទចំណងជើង */
+.accent-text {
+  color: var(--accent-orange);
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+}
+
+/* ស្ទីល Feature Items */
+.feature-item {
+  padding: 10px;
+}
+
+.icon-box {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.feature-item h5 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* ប៊ូតុង */
+.btn-discover {
+  background-color: var(--accent-orange);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 50px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.btn-discover:hover {
+  background-color: #bc6e1d;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive សម្រាប់ទូរស័ព្ទ */
+@media (max-width: 991px) {
+  .premium-coffee-section {
+    padding: 60px 0;
+  }
+  .main-img {
+    height: 300px;
+  }
+}
+/* ===================footer */
+.coffee-footer {
+  background-color: #1a1a1a; /* Even deeper dark for premium look */
+  font-family: "Montserrat", sans-serif;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #adb5bd;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+  color: #d4a373; /* Match your Latte/Coffee color */
+  padding-left: 8px;
+}
+
+.social-links a {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  border-radius: 50%;
+  margin-right: 10px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  background: #d4a373;
+  transform: translateY(-5px);
+}
+
+.newsletter-input input:focus {
+  box-shadow: none;
+  border-color: #d4a373;
+}
+
+.newsletter-input .btn-warning {
+  background-color: #d4a373;
+  border-color: #d4a373;
+  color: #fff;
+  font-weight: bold;
+}
+
+.footer-brand span {
+  font-family: "Playfair Display", serif;
+  letter-spacing: 1px;
+}
+/* ================================= seller */
+/* ការរចនា Header ជារួមឱ្យនៅចំកណ្តាល */
+.best-seller-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px; /* គម្លាតរវាងបន្ទាត់ និងអក្សរ */
+  margin-bottom: 5px;
+}
+.line {
+  height: 2px;
+  flex-grow: 1; /* ឱ្យបន្ទាត់វែងបំផុតតាមដែលអាចធ្វើទៅបាន */
+  max-width: 80px; /* កំណត់ប្រវែងបន្ទាត់កុំឱ្យវែងពេក */
+  background: linear-gradient(to right, transparent, #e63946, transparent);
+  border-radius: 2px;
+}
+.section-title-center {
+  margin-bottom: 0;
+  font-size: 3rem;
+  letter-spacing: 4px; /* ពន្លាតអក្សរឱ្យមើលទៅទំនើប */
+  color: #333;
+  position: relative;
+}
+.text-center.text-muted {
+  font-style: italic;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  color: #073322;
+}
+/* ===== MENU LOAD ANIMATION ===== */
+.menu-card {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.6s ease forwards;
+}
+
+/* Delay animation for each card */
+.menu-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.menu-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.menu-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.menu-card:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.menu-card:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+/* Fade Up Keyframes */
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== HOVER EFFECT ===== */
+.menu-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== IMAGE ZOOM ===== */
+.menu-card img {
+  transition: transform 0.4s ease;
+}
+
+.menu-card:hover img {
+  transform: scale(1.08);
+}
+
+/* ===== PRICE ANIMATION ===== */
+.price {
+  animation: pricePulse 2.5s infinite;
+}
+
+@keyframes pricePulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* ===== FILTER SMOOTH EFFECT ===== */
+.menu-card {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Hide smoothly */
+.menu-card[style*="display: none"] {
+  opacity: 0;
+  transform: scale(0.95);
+}
+@media (max-width: 575px) {
+  h1 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  .carousel img {
+    width: 180px;
+    height: 180px;
+  }
+  .card-body {
+    padding: 1rem;
+    text-align: center;
+  }
+  .btn {
+    width: 100%;
+    margin-top: 1rem;
+  }
+}
+
+/* 2️⃣ Small phones (576px–767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+  h1 {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+  .carousel img {
+    width: 220px;
+    height: 220px;
+  }
+  .card-body {
+    text-align: center;
+  }
+}
+
+/* 3️⃣ Medium tablets (768px–991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+  .carousel img {
+    width: 280px;
+    height: 280px;
+  }
+  .card-body {
+    text-align: center;
+  }
+}
+
+/* 4️⃣ Large laptops (992px–1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+  .carousel img {
+    width: 320px;
+    height: 320px;
+  }
+}
+
+/* 5️⃣ Extra large desktops (≥1200px) */
+@media (min-width: 1200px) {
+  h1 {
+    font-size: 3rem;
+  }
+  .carousel img {
+    width: 350px;
+    height: 350px;
+  }
+}
+
+/* 6️⃣ Ultra large screens (≥1600px) */
+@media (min-width: 1600px) {
+  h1 {
+    font-size: 3.5rem;
+  }
+  .carousel img {
+    width: 400px;
+    height: 400px;
+  }
+}
